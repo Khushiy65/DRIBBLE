@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#bottom{
+    margin-top: 15px;
+    /* background-color: #F6B0ED; */
+    /* white-space: nowrap; */
+    /* overflow-y: hidden; */
+    /* overflow-x: auto; */
+    padding-left: 10px;
+}
+.elm{
+    width: 100%;
+    height:500px;
+    /* background-color: rebeccapurple; */
+    /* height: 100%; */
+    /* display: inline-block; */
+    border-radius: 20px;
+    margin-right: 15px;
+    position: relative;
+    display: flex;
+    overflow: hidden;
+}
+.elm img{
+    height: 70%;
+    width: 30%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.elm video{
+    height: 70%;
+    width: 30%;
+    object-fit: cover;
+    border-radius: 20px;
+   /* object-position: right 0em top 10px */
+}
+
+#hire{
+    text-transform: uppercase;
+    font-size: 2.5vw;
+    font-weight: 900;
+    height: 25vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#ooo{
+    height: 70%;
+    width: 30%;
+    object-fit: cover;
+    border-radius: 20px;
+    object-position: top;
+}
